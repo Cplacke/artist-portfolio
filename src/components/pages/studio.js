@@ -9,7 +9,9 @@ export const getStudioComponent = () => {
         if (dir.isDirectory) {
             sets[dir.name] = []
             for (const file of Deno.readDirSync(`./assets/images/studio/${dir.name}`)) {
-                sets[dir.name].push(`/assets/images/studio/${dir.name}/${file.name}`)
+                if (!file.name.startsWith('.')) {
+                    sets[dir.name].push(`/assets/images/studio/${dir.name}/${file.name}`)
+                }
             }
         }   
     }
