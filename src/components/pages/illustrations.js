@@ -7,7 +7,9 @@ export const getIllustrationsComponent = () => {
 
     const images = [];
     for (const file of Deno.readDirSync("./assets/images/illustrations")) {
-        images.push(`/assets/images/illustrations/${file.name}`);
+        if (!file.name.startsWith('.')) {
+            images.push(`/assets/images/illustrations/${file.name}`);
+        }
     }
 
     const portfolioBodyHtml = `

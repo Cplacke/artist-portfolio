@@ -32,6 +32,7 @@ export const getMainDocuemnt = (bodyHtml) => {
                 <link rel="stylesheet" href="./assets/main.css" />
                 <link rel="stylesheet" href="./assets/section.css" />
                 <title>${ config.name }</title>
+                <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
                 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
                 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
             </head>
