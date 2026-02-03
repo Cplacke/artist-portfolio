@@ -1,5 +1,3 @@
-import {svgScallops} from '../../assets/svg/index.js'
-
 export const getHeaderComponent = (color = 'light-green') => {
     return `
         <div class="text-${color}">
@@ -19,8 +17,4 @@ export const getHeaderComponent = (color = 'light-green') => {
 
 // 
 //            ${ svgScallops(`var(--color-${color})`, 'style="height: 30px;"')}
-// 
-// 
-// 
-// 
 // 
