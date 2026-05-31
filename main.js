@@ -1,12 +1,10 @@
 // import { getHomeComponent, getGalleryDocuemnt } from './src/generate.js'
-import { serve } from "https://deno.land/std@0.116.0/http/server.ts";
 import { getHeaders } from './util.js'
 import { getHomePage, getIllustrationsPage, getBooksPage, getStudioPage, getAboutPage, getContactPage } from "./src/components/pages/index.js";
 import { getMainDocuemnt } from "./src/components/common.js";
 
 
-
-serve((req) => {
+Deno.serve((req) => {
     const assetsCheck = /\/assets\/(.*)/i.exec(req.url)
 
     if (assetsCheck) {
